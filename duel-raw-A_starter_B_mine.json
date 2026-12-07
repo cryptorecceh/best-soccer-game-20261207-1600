@@ -1,0 +1,30 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Entry A is a falling-block arcade mock, not soccer: no pitch, teams, ball, scoreboard or match clock, so it fails the first criterion. Entry B clearly shows a playable 5v5 soccer game with marked pitch, goals, kits, score/clock, goal and full-time screens, plus structured source split into world, AI, input, audio and render. B is the clear winner.\n\nVerdict: **Entry B**  \nMargin: **5**",
+        "reasoning_content": "We need answer judge comparison. Need follow criteria, first difference. A Block Dodger not soccer, no pitch etc. B complete soccer game shown. So B wins strongly. Need mention source structure maybe. Short reason under 600 chars, verdict naming A or B, margin 1-5. Need perhaps explain A not soccer vs B. Margin 5. Ensure under 600 chars. We can say Entry A is falling-block arcade mock, no soccer pitch/teams/ball/clock/match; fails criterion 1. Entry B screenshots show full 5v5 soccer, goals, scoreboard/clock, fulltime stats; source split into world/ai/input/audio/render. B wins. Verdict Entry B, margin 5. Character count? Keep concise.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796663556,
+  "id": "221eb495-c1b6-4f2c-862f-773376204b7c",
+  "model": "deepseek/deepseek-v4.1-flash:free",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 263,
+    "completion_tokens_details": {
+      "reasoning_tokens": 162
+    },
+    "prompt_tokens": 2894,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2816
+    },
+    "total_tokens": 3157
+  }
+}

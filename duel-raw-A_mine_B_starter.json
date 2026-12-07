@@ -1,0 +1,30 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "logprobs": null,
+      "message": {
+        "content": "Entry A is a complete, playable soccer game: its screenshots show a marked pitch, two teams, ball, scoreboard and clock, plus goals, full time, stats and a tournament/penalty flow. Entry B is a falling-block arcade starter, not a soccer game at all, so it fails the first criterion decisively. A also has clearer structure split into world, AI, input, audio and render files.\n\nVerdict: A\nMargin: 5",
+        "reasoning_content": "We need answer as judge. Need compare. Entry A is soccer complete. Entry B is Block Dodger falling-block arcade, not soccer, no pitch/teams/ball. Criterion 1 decisive. Need short reason under 600 chars, verdict A, margin 1-5. Need perhaps margin 5 because complete playable soccer vs not soccer. We should mention screenshots show pitch goals teams ball scoreboard clock match end; B is arcade no soccer. Code structure maybe A strong. Margin 5. Need ensure under 600 chars. Also maybe quote file names if code, but no need. Final concise.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1796663550,
+  "id": "a465c639-625b-44be-8cb5-53a17fb477db",
+  "model": "deepseek/deepseek-v4.1-flash:free",
+  "object": "chat.completion",
+  "usage": {
+    "completion_tokens": 229,
+    "completion_tokens_details": {
+      "reasoning_tokens": 129
+    },
+    "prompt_tokens": 2894,
+    "prompt_tokens_details": {
+      "cache_write_tokens": 0,
+      "cached_tokens": 2816
+    },
+    "total_tokens": 3123
+  }
+}
